@@ -16,6 +16,7 @@
     "test:cache": "ts-node --transpile-only src/middleware/__tests__/run-cache.ts",
     "test:smart-scheduling": "ts-node --transpile-only src/services/__tests__/run-smart-scheduling.ts",
     "test:verification": "ts-node --transpile-only src/services/__tests__/run-verification.ts",
+    "test:mobile-marketplace": "ts-node --transpile-only src/services/__tests__/run-mobile-marketplace.ts",
     "test:audit-archival": "ts-node --transpile-only src/jobs/__tests__/run-audit-archival.ts",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write \"src/**/*.ts\"",
