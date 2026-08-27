@@ -49,6 +49,8 @@ import mentorOnboardingRoutes from "../mentor-onboarding.routes";
 import featureFlagRoutes from "../feature-flag.routes";
 import offlineRoutes from "../offline.routes";
 import syncRoutes from "../sync.routes";
+import mobileRoutes from "../mobile.routes";
+import marketplaceRoutes from "../marketplace.routes";
 
 import { BookingsService } from "../../services/bookings.service";
 import { logger } from "../../utils/logger";
@@ -134,5 +136,7 @@ router.use("/offline", offlineRoutes);
 
 // Offline sync v2 — vector-clock batch sync endpoints (issue #689)
 router.use("/sync", syncRoutes);
+router.use("/mobile", mobileRoutes);
+router.use("/marketplace", marketplaceRoutes);
 
 export default router;
